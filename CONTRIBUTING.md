@@ -5,7 +5,7 @@ Contributions are welcome. Please follow these guidelines.
 ## Development Setup
 
 ```bash
-git clone https://github.com/USERNAME/web-tools-mcp.git
+git clone https://github.com/hellowind777/web-tools-mcp.git
 cd web-tools-mcp
 pip install -r requirements.txt
 ```

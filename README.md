@@ -23,7 +23,7 @@ Multi-engine web search and content extraction MCP server for AI agents. Drop-in
 ### Install
 
 ```bash
-git clone https://github.com/USERNAME/web-tools-mcp.git
+git clone https://github.com/hellowind777/web-tools-mcp.git
 cd web-tools-mcp
 pip install -r requirements.txt
 ```
