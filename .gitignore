@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtualenv
+venv/
+.env
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sensitive - API keys, tokens, credentials
+.env
+*.key
+*.pem
+credentials.json
+secrets.*
+config.local.*
+
+# Logs
+*.log
+logs/
